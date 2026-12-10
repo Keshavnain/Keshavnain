@@ -26,16 +26,7 @@ root@keshavnain:~$ ls -la ./featured-repos
 
 ```
 
-### `>_ LIVE.METRICS`
 
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Keshavnain&show_icons=true&bg_color=0d1117&title_color=00ff88&icon_color=38bdf8&text_color=c9d1d9&border_color=30363d&hide_border=false" alt="Keshav Nain GitHub Stats" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keshavnain&layout=compact&bg_color=0d1117&title_color=00ff88&text_color=c9d1d9&border_color=30363d" alt="Keshav Nain Top Languages" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Keshavnain&bg_color=0d1117&color=00ff88&line=38bdf8&point=00ff88&area=true&hide_border=false&border_color=30363d" alt="Keshav Nain Contribution Activity Graph" width="96%" />
-
-</div>
 
 ### `>_ UPLINK.CHANNELS`
 
