@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="370" viewBox="0 0 900 370" role="img" aria-label="Keshav Nain Dot-Matrix Hacker Profile">
+  <defs>
+    <pattern id="bgDots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.95" fill="#21262d" />
+    </pattern>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="typingClip">
+      <rect x="84" y="54" width="0" height="40">
+        <animate
+          attributeName="width"
+          values="0;666;666;0;0"
+          keyTimes="0;0.52;0.84;0.94;1"
+          dur="6.5s"
+          repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    <style>
+      .blink { animation: blinkAnim 0.85s steps(2, start) infinite; }
+      @keyframes blinkAnim { to { opacity: 0; } }
+    </style>
+  </defs>
+
+  <!-- Outer Dotted-Border Terminal Frame -->
+  <rect x="2" y="2" width="896" height="366" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <rect x="3" y="38" width="894" height="329" rx="12" fill="url(#bgDots)" />
+
+  <!-- Top Terminal Header -->
+  <path d="M 2 16 Q 2 2 16 2 L 884 2 Q 898 2 898 16 L 898 38 L 2 38 Z" fill="#161b22" />
+  <line x1="2" y1="38" x2="898" y2="38" stroke="#30363d" stroke-width="1" />
+  <circle cx="22" cy="20" r="5" fill="#ff5f56" />
+  <circle cx="40" cy="20" r="5" fill="#ffbd2e" />
+  <circle cx="58" cy="20" r="5" fill="#27c93f" />
+  <text x="80" y="24" fill="#8b949e" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">root@keshavnain:~# cat ./profile.sys</text>
+  <text x="878" y="24" fill="#00ff88" font-size="11" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">● SESSION: ACTIVE</text>
+
+  <!-- Animated Hacker Typing Header -->
+  <text x="54" y="81" fill="#00ff88" font-size="16" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" filter="url(#glow)">&gt;_</text>
+  <g clip-path="url(#typingClip)">
+    <text x="86" y="81" textLength="660" lengthAdjust="spacing" font-size="15.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+      <tspan fill="#00ff88">FULL-STACK DEVELOPER</tspan><tspan fill="#30363d">  ·  </tspan><tspan fill="#e6edf3">HISAR, INDIA</tspan><tspan fill="#30363d">  ·  </tspan><tspan fill="#38bdf8">@KESHAVNAIN</tspan>
+    </text>
+  </g>
+  <!-- Synced Blinking Terminal Cursor -->
+  <rect x="86" y="65" width="9" height="19" rx="1.5" fill="#00ff88" filter="url(#glow)" class="blink">
+    <animate
+      attributeName="x"
+      values="86;752;752;86;86"
+      keyTimes="0;0.52;0.84;0.94;1"
+      dur="6.5s"
+      repeatCount="indefinite" />
+  </rect>
+
+  <!-- Dotted Divider -->
+  <line x1="42" y1="108" x2="858" y2="108" stroke="#30363d" stroke-width="1.3" stroke-dasharray="2 5" />
+
+  <!-- Profile Info Matrix -->
+  <g>
+    <text x="54" y="138" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"><tspan fill="#00ff88">●</tspan> <tspan fill="#8b949e" font-weight="600">HANDLE</tspan><tspan fill="#30363d"> .................. </tspan><tspan fill="#38bdf8">@Keshavnain</tspan></text>
+    <text x="54" y="163" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"><tspan fill="#00ff88">●</tspan> <tspan fill="#8b949e" font-weight="600">NAME</tspan><tspan fill="#30363d"> .................... </tspan><tspan fill="#e6edf3">Keshav Nain</tspan></text>
+    <text x="54" y="188" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"><tspan fill="#00ff88">●</tspan> <tspan fill="#8b949e" font-weight="600">ROLE</tspan><tspan fill="#30363d"> .................... </tspan><tspan fill="#00ff88">Full-Stack Developer</tspan></text>
+    <text x="54" y="213" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"><tspan fill="#00ff88">●</tspan> <tspan fill="#8b949e" font-weight="600">LOCATION</tspan><tspan fill="#30363d"> ................ </tspan><tspan fill="#e6edf3">Hisar, India</tspan></text>
+    <text x="54" y="238" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"><tspan fill="#00ff88">●</tspan> <tspan fill="#8b949e" font-weight="600">STATUS</tspan><tspan fill="#30363d"> .................. </tspan><tspan fill="#00ff88">Active // Open to Collaborations</tspan></text>
+    <text x="54" y="263" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"><tspan fill="#00ff88">●</tspan> <tspan fill="#8b949e" font-weight="600">CURRENTLY.BUILDING</tspan><tspan fill="#30363d"> ...... </tspan><tspan fill="#38bdf8">Airbnb-Clone</tspan></text>
+    <text x="54" y="288" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"><tspan fill="#00ff88">●</tspan> <tspan fill="#8b949e" font-weight="600">LEARNING</tspan><tspan fill="#30363d"> ................ </tspan><tspan fill="#c9d1d9">Frontend · Backend · Database</tspan></text>
+    <text x="54" y="313" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"><tspan fill="#00ff88">●</tspan> <tspan fill="#8b949e" font-weight="600">CORE.STACK</tspan><tspan fill="#30363d"> .............. </tspan><tspan fill="#e6edf3">HTML · CSS · JavaScript · MongoDB · Node.js · Express.js</tspan></text>
+    <text x="54" y="338" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"><tspan fill="#00ff88">●</tspan> <tspan fill="#8b949e" font-weight="600">CONTACT</tspan><tspan fill="#30363d"> ................. </tspan><tspan fill="#a78bfa">nainkeshav16@gmail.com</tspan></text>
+  </g>
+</svg>
