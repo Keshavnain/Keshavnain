@@ -25,7 +25,11 @@ root@keshavnain:~$ ls -la ./featured-repos
   [04]  Calculator-app
 
 ```
+### `>_ SKILLS.MATRIX // LANGUAGES & TOOLS
 
+<div align="center">
+<img src="https://skillicons.dev/icons?i=bootstrap,c,cpp,css,express,git,html,js,linux,mongodb,mysql,nodejs&theme=dark" alt="Bootstrap, C, C++, CSS3, Express, Git, HTML5, JavaScript, Linux, MongoDB, MySQL, Node.js" />
+</div>
 
 
 ### `>_ UPLINK.CHANNELS`
